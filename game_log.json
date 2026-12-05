@@ -1,0 +1,12 @@
+﻿[2026-12-05 17:00:03] [INFO] [USER] Команда пользователя: set_format json
+{"timestamp": "2026-12-05 17:00:03", "level": "INFO", "source": "USER", "message": "Команда пользователя: create unit archer at 7,7"}
+{"timestamp": "2026-12-05 17:00:03", "level": "INFO", "source": "BASE", "message": "Создан юнит Archer (ID=6) на позиции (7,7)"}
+{"timestamp": "2026-12-05 17:00:03", "level": "INFO", "source": "USER", "message": "Команда пользователя: move unit 6 to 7,8"}
+{"timestamp": "2026-12-05 17:00:03", "level": "INFO", "source": "UNIT:Archer", "message": "Юнит ID=6 переместился с (7,7) на (7,8)"}
+{"timestamp": "2026-12-05 17:00:03", "level": "INFO", "source": "USER", "message": "Команда пользователя: attack unit 6 target 3"}
+{"timestamp": "2026-12-05 17:00:03", "level": "INFO", "source": "COMBAT", "message": "Расчёт боя: атакующий ID=6 -> цель ID=3, базовая атака=40, броня ландшафта=0, итоговый урон=40"}
+{"timestamp": "2026-12-05 17:00:03", "level": "INFO", "source": "UNIT:Mage", "message": "Юнит ID=3 получил урон 40 (осталось HP: 0)"}
+{"timestamp": "2026-12-05 17:00:03", "level": "ALERT", "source": "UNIT:Mage", "message": "Юнит ID=3 уничтожен"}
+{"timestamp": "2026-12-05 17:00:03", "level": "ALERT", "source": "COMBAT", "message": "Боевая потеря: юнит ID=3 уничтожен в бою юнитом ID=6"}
+{"timestamp": "2026-12-05 17:00:03", "level": "INFO", "source": "USER", "message": "Команда пользователя: stats units"}
+{"timestamp": "2026-12-05 17:00:03", "level": "INFO", "source": "USER", "message": "Команда пользователя: set_logger null"}

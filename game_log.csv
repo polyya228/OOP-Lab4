@@ -1,0 +1,8 @@
+﻿{"timestamp": "2026-12-05 17:00:03", "level": "INFO", "source": "USER", "message": "Команда пользователя: set_format csv"}
+2026-12-05 17:00:03;INFO;USER;Команда пользователя: create unit flying at 9,9
+2026-12-05 17:00:03;INFO;BASE;Создан юнит Flying (ID=7) на позиции (9,9)
+2026-12-05 17:00:03;INFO;USER;Команда пользователя: build aviary at 8,1
+2026-12-05 17:00:03;INFO;BASE;Построено здание 'aviary' (ID=3) на (8,1), стоимость: 140
+2026-12-05 17:00:03;INFO;USER;Команда пользователя: research armor_upgrade
+2026-12-05 17:00:03;INFO;BASE;Изучена технология 'armor_upgrade' (затрачено ресурсов: 80)
+2026-12-05 17:00:03;INFO;USER;Команда пользователя: set_logger console
